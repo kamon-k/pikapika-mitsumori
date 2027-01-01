@@ -1,0 +1,10 @@
+{
+  "name": "recording-test-page",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "e2e": "node e2e/run.mjs",
+    "stamp": "node tools/stamp.mjs"
+  }
+}
